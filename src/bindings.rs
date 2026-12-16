@@ -2,7 +2,7 @@
 
 pub const IR_VERSION_MAJOR: u32 = 4;
 pub const IR_VERSION_MINOR: u32 = 0;
-pub const IR_VERSION_PATCH: u32 = 3;
+pub const IR_VERSION_PATCH: u32 = 4;
 pub const IRDescriptorRangeOffsetAppend: u32 = 4294967295;
 pub const IRIntrinsicMaskClosestHitAll: u64 = 2147483647;
 pub const IRIntrinsicMaskMissShaderAll: u64 = 32767;
@@ -907,6 +907,7 @@ pub enum IRGPUFamily {
     Apple8 = 1008,
     Apple9 = 1009,
     Apple10 = 1010,
+    Apple11 = 1011,
     Metal3 = 5001,
 }
 #[repr(u32)]

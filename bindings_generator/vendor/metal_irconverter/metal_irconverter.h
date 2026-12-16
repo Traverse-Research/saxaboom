@@ -807,6 +807,7 @@ typedef enum IRGPUFamily
     IRGPUFamilyApple8  = 1008,
     IRGPUFamilyApple9  = 1009,
     IRGPUFamilyApple10 = 1010,
+    IRGPUFamilyApple11 = 1011,
     
     IRGPUFamilyMetal3  = 5001
 } IRGPUFamily;
